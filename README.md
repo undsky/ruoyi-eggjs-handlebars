@@ -2,15 +2,19 @@
 
 > Egg plugin for handlebars
 
+| 公众号                                       | 微信交流群                                                      |
+| -------------------------------------------- | --------------------------------------------------------------- |
+| ![公众号](https://cdn.undsky.com/img/gh.jpg) | ![微信交流群](https://cdn.undsky.com/img/doudouqun.jpg?v=2.0.1) |
+
 ## 目录
 
 - [安装](#安装)
+- [支持的 egg 版本](#支持的-egg-版本)
 - [开启插件](#开启插件)
 - [配置](#配置)
-- [使用方法](#使用方法)
-- [内置 Helpers](#内置-helpers)
-- [Partials (代码片段)](#partials-代码片段)
-- [完整示例项目](#完整示例项目)
+- [示例](#示例)
+- [完整项目](#完整项目)
+- [请我喝杯咖啡](#请我喝杯咖啡)
 - [联系方式](#联系方式)
 - [贡献指南](#贡献指南)
 - [License](#license)
@@ -53,11 +57,11 @@ config.handlebars = {
     assumeObjects: false,
     preventIndent: true,
     ignoreStandalone: true,
-    explicitPartialContext: true
+    explicitPartialContext: true,
   },
   runtimeOptions: {
     allowProtoMethodsByDefault: true,
-    allowProtoPropertiesByDefault: true
+    allowProtoPropertiesByDefault: true,
   },
   partialsPath: null, // 默认在 view.root 对应的 partials 目录下
   ts: true, // CSS、JavaScript 外部资源引用是否添加时间戳
@@ -87,12 +91,12 @@ async index() {
 <!-- app/view/index.html -->
 <!DOCTYPE html>
 <html>
-<head>
-  <title>{{title}}</title>
-</head>
-<body>
-  <h1>Hello {{name}}!</h1>
-</body>
+  <head>
+    <title>{{title}}</title>
+  </head>
+  <body>
+    <h1>Hello {{name}}!</h1>
+  </body>
 </html>
 ```
 
@@ -102,20 +106,17 @@ async index() {
 
 ```html
 {{#xif "age > 18"}}
-  <p>成年人</p>
+<p>成年人</p>
 {{else}}
-  <p>未成年</p>
+<p>未成年</p>
 {{/xif}}
 ```
 
 #### math - 数学运算
 
 ```html
-{{math value "+" 10}}
-{{math value "-" 5}}
-{{math value "*" 2}}
-{{math value "/" 2}}
-{{math value "%" 3}}
+{{math value "+" 10}} {{math value "-" 5}} {{math value "*" 2}} {{math value "/"
+2}} {{math value "%" 3}}
 ```
 
 #### link - 引入 CSS
@@ -151,10 +152,15 @@ async index() {
 
 ---
 
-
-## 完整示例项目
+## 完整项目
 
 参考 [ruoyi-eggjs](https://github.com/undsky/ruoyi-eggjs) 项目查看完整使用示例。
+
+## 请我喝杯咖啡
+
+如果项目对你有帮助，可以请我喝杯咖啡 ☕️
+
+<img src="https://cdn.undsky.com/img/weixin10.jpg" max-width="300" height="500" /> <img src="https://cdn.undsky.com/img/zhifubao10.jpg" max-width="300" height="500" />
 
 ## 联系方式
 
